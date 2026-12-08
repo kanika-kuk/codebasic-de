@@ -176,7 +176,7 @@ employee_sales AS
         sales_rep_id,
         SUM(order_total) AS own_sales
     FROM fact_orders
-    WHERE order_status = 'Completed'
+    WHERE UPPER(order_status) = 'COMPLETED'
     GROUP BY sales_rep_id
 )
 SELECT
