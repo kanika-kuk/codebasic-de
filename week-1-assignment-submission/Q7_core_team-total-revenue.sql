@@ -31,7 +31,7 @@ SELECT
     emp.employee_id,
     emp.employee_name,
     emp.role,
-    COALESCE(SUM(es.own_sales), 0) AS team_completed_sales
+    COALESCE(SUM(es.own_sales), 0) AS team_total_revenue
 FROM dim_employee emp
 LEFT JOIN employee_hierarchy eh
     ON emp.employee_id = eh.manager_employee_id
