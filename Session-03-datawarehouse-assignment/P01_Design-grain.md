@@ -1,8 +1,6 @@
 ### 1. Grain
 
--- Grain: Each row represents a single booking made by a passenger for a specific flight,
--- capturing the booking details, travel information, fare, taxes, booking status,
--- and miles earned for that booking.
+- `Grain`: Each row represents a single booking made by a passenger for a specific flight, capturing the booking details, travel information, fare, taxes, booking status, and miles earned for that booking.
 
 ### 2. Column Classification
 **Dimension Keys / Dimension-related columns:**
@@ -26,5 +24,5 @@
 
 ### 3. Additive vs. Non-additive Measures
 
--- Additive measures: fare_amount, tax_amount and miles_earned can be summed across bookings. 
--- Non-additive measures: average fare, profit margin (%) and discount percentage, as these cannot be meaningfully summed across records.
+- `Additive measures`: fare_amount, tax_amount and miles_earned can be summed across bookings. 
+- `Non-additive measures`: average fare, profit margin (%) and discount percentage, as these cannot be meaningfully summed across records.
