@@ -91,37 +91,14 @@ GO
 CREATE TABLE dw.FactTicketSales (
     FactTicketSalesKey BIGINT PRIMARY KEY,
 
-    -- Dimension foreign keys
-    DateKey      INT NOT NULL,
-    PassengerKey       BIGINT NOT NULL,
-    FlightKey          BIGINT NOT NULL,
-    AirportKey   BIGINT NOT NULL,
-    AircraftKey        BIGINT NOT NULL,
+    DateKey      INT NOT NULL REFERENCES dw.DimDate(DateKey),
+    PassengerKey BIGINT NOT NULL REFERENCES dw.DimPassenger(PassengerKey),
+    FlightKey    BIGINT NOT NULL REFERENCES dw.DimFlight(FlightKey),
+    AirportKey   BIGINT NOT NULL REFERENCES dw.DimAirport(AirportKey),
+    AircraftKey  BIGINT NOT NULL REFERENCES dw.DimAircraft(AircraftKey),
 
-    -- Additive measures
     FareAmount   DECIMAL(18,2) NOT NULL,
     TaxAmount    DECIMAL(18,2) NOT NULL,
-    MilesEarned  BIGINT NOT NULL,
-
-    -- Foreign key constraints
-    CONSTRAINT FK_Fact_Date
-        FOREIGN KEY (DateKey)
-        REFERENCES dw.DimDate(DateKey),
-
-    CONSTRAINT FK_Fact_Passenger
-        FOREIGN KEY (PassengerKey)
-        REFERENCES dw.DimPassenger(PassengerKey),
-
-    CONSTRAINT FK_Fact_Flight
-        FOREIGN KEY (FlightKey)
-        REFERENCES dw.DimFlight(FlightKey),
-
-    CONSTRAINT FK_Fact_Airport
-        FOREIGN KEY (AirportKey)
-        REFERENCES dw.DimAirport(AirportKey),
-
-    CONSTRAINT FK_Fact_Aircraft
-        FOREIGN KEY (AircraftKey)
-        REFERENCES dw.DimAircraft(AircraftKey)
+    MilesEarned  BIGINT NOT NULL
 );
 GO
