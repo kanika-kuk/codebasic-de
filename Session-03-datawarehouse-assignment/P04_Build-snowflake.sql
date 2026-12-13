@@ -1,4 +1,6 @@
 --IDENTITY(1,1) is another way to auto generate surrogate key
+--TRADEOFF: Normalizing the airport geography into separate airport, city, and country tables reduces data duplication and improves data consistency
+--However, introduces additional joins and makes reporting queries slightly more complex.
 
 -- ================================================================
 -- Making sure table doesn't exists and dropping based on FK order
