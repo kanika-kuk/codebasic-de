@@ -3,7 +3,8 @@ IF SCHEMA_ID('dw') IS NULL
     EXEC('CREATE SCHEMA dw');
 GO
 
--- Dropping tables first to make sure it doesn't exists. Starting with central fact table due to forgein key constaints 
+-- Dropping tables first to make sure it doesn't exists as SSMS doesn't support "create and replace table" command. 
+-- Starting with central fact table due to forgein key constaints 
 -- All the fields with "key" in it are surrogate key and IDs fields are business IDs
 
 
