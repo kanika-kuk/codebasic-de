@@ -191,7 +191,14 @@ INNER JOIN dw.DimAirport a
     ON bf.origin_airport_code = a.AirportCode
 
 INNER JOIN dw.DimAircraft ac
-    ON bf.aircraft_code = ac.AircraftCode;
+    ON bf.aircraft_code = ac.AircraftCode
+
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM dw.FactTicketSales tgt
+    WHERE tgt.DateKey = d.DateKey
+      AND tgt.PassengerKey = p.PassengerKey
+);
 GO
 
 
