@@ -38,7 +38,7 @@ python S05_file_streaming.py
 
 ## 3. Run Pricing Tests (Solution 6)
 
-Run from the S05_python_advance_assessment/S06_pricing folder.:
+Run from the `S05_python_advance_assessment/S06_pricing` folder.:
 
 ```bash
 pytest
