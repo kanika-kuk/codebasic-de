@@ -4,7 +4,8 @@ This repository contains Python exercises covering API integration, pagination, 
 
 ## 1. Project Structure
 
-```S05_python_advance_assessment
+```text
+   S05_python_advance_assessment
       data/
           starter/
           sales.csv
@@ -22,7 +23,7 @@ This repository contains Python exercises covering API integration, pagination, 
 
 ## 2. Run Solutions 1–5
 
-Keep all scripts for the first five solutions inside the S05_python_advance_assessment folder.
+Keep all scripts for the first five solutions inside the `S05_python_advance_assessment` folder.
 Open the terminal in the repository and execute:
 
 ```bash
