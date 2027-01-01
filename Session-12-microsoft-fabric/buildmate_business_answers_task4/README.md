@@ -30,6 +30,6 @@ Using **filter(~coalesce(bad, False))** retains those records and ensures the cu
 ## 4. Acceptance Criteria
 
 - All six queries returned the required columns with specified rounding.
-- Depot-level revenue reconciled to approximately ₹5 crore.
+- Depot-level revenue reconciled to approximately **₹5 crore**.
 - Currently-out machine count reconciled with the Silver layer: **175 machines**.
 - Stakeholder findings documented for Rhea and Arun.
